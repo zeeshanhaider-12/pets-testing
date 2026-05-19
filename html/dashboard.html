@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Command Center | FurEver Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/theme-light.css">
+  <link rel="stylesheet" href="../css/contrast-fix.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-container"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Command Center</h2>
+          <p id="page-subtitle">Live overview of rescue operations</p>
+        </div>
+        <div class="user-pill">
+          <div class="user-avatar" id="user-avatar">A</div>
+          <span id="user-name">Admin</span>
+        </div>
+      </header>
+      <div class="page-body">
+        
+        <div id="page-alert" class="alert hidden"></div>
+        <div class="stat-grid" id="stats-grid"></div>
+        <section>
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">Recent Rescue Feed</h3>
+              <p class="section-sub">Latest 5 rescues with timestamps</p>
+            </div>
+            <a href="manage-pets.html" class="btn btn-secondary btn-sm">Manage Strays</a>
+          </div>
+          <div class="rescue-timeline" id="recent-feed"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donations | FurEver Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/theme-light.css">
+  <link rel="stylesheet" href="../css/contrast-fix.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-container"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Donations</h2>
+          <p id="page-subtitle">Track donor contributions and shelter funds</p>
+        </div>
+        <div class="user-pill">
+          <div class="user-avatar" id="user-avatar">A</div>
+          <span id="user-name">Admin</span>
+        </div>
+      </header>
+      <div class="page-body">
+        <div id="page-alert" class="alert hidden"></div>
+
+        <div class="stat-grid stat-grid-compact" id="donation-stats"></div>
+
+        <div class="toolbar">
+          <div class="toolbar-filters">
+            <div class="search-wrap">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <input type="text" id="donation-search" class="input" placeholder="Search donor, email, notes...">
+            </div>
+            <select id="filter-method" class="select filter-select" aria-label="Filter by payment method">
+              <option value="">All Methods</option>
+              <option value="Cash">Cash</option>
+              <option value="Bank">Bank</option>
+              <option value="Card">Card</option>
+              <option value="Online">Online</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-primary" id="open-donation-modal">+ Record Donation</button>
+        </div>
+
+        <div class="donation-list" id="donations-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="donation-modal">
+    <div class="modal-overlay" id="donation-modal-overlay"></div>
+    <div class="modal-panel">
+      <div class="modal-content" id="donation-modal-content">
+        <div class="modal-header">
+          <h3 id="donation-modal-title">Record Donation</h3>
+          <button type="button" class="modal-close" id="close-donation-modal" aria-label="Close">&times;</button>
+        </div>
+        <form id="donation-form">
+          <div class="form-grid">
+            <div class="full">
+              <label>Donor Name *</label>
+              <input class="input" name="donor_name" required placeholder="Full name or organization">
+            </div>
+            <div>
+              <label>Email</label>
+              <input class="input" type="email" name="email" placeholder="optional@email.com">
+            </div>
+            <div>
+              <label>Phone</label>
+              <input class="input" name="phone" placeholder="0300-0000000">
+            </div>
+            <div>
+              <label>Amount (Rs.) *</label>
+              <input class="input" type="number" name="amount" min="1" step="0.01" required placeholder="1000">
+            </div>
+            <div>
+              <label>Payment Method *</label>
+              <select class="select" name="payment_method" required>
+                <option value="Cash">Cash</option>
+                <option value="Bank">Bank</option>
+                <option value="Card">Card</option>
+                <option value="Online">Online</option>
+              </select>
+            </div>
+            <div>
+              <label>Donation Date *</label>
+              <input class="input" type="date" name="donated_at" required>
+            </div>
+            <div class="full">
+              <label>Notes</label>
+              <textarea class="input" name="notes" rows="3" placeholder="Purpose, receipt ref, campaign..."></textarea>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-secondary" id="cancel-donation-modal">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="donation-form-submit">Save Donation</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/donations.js"></script>
+</body>
+</html>

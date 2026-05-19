@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roster Analytics | FurEver Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/theme-light.css">
+  <link rel="stylesheet" href="../css/contrast-fix.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-container"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Roster Analytics</h2>
+          <p id="page-subtitle">Category breakdown, medical roster, and success logs</p>
+        </div>
+        <div class="user-pill">
+          <div class="user-avatar" id="user-avatar">A</div>
+          <span id="user-name">Admin</span>
+        </div>
+      </header>
+      <div class="page-body">
+        <div id="page-alert" class="alert hidden"></div>
+
+        <h3 class="section-title">Category Breakdown</h3>
+        <p class="section-sub" style="margin-top:-0.5rem;margin-bottom:1rem;">Dogs, cats, rabbits, and other animals in the rescue population</p>
+        
+        <div class="category-meters card" id="category-meters" style="padding:1.5rem;margin-bottom:2rem;"></div>
+
+        <h3 class="section-title">Population by Type</h3>
+        <p class="section-sub" style="margin-top:-0.5rem;margin-bottom:1rem;">Share of each species in the rescue</p>
+        <div class="type-donut-grid" id="type-grid"></div>
+
+        <h3 class="section-title critical" style="margin-top:2rem">Medical Emergency Alerts</h3>
+        <p class="section-sub" style="margin-top:-0.5rem;margin-bottom:1rem;">Sick or injured — needs immediate attention</p>
+        <div class="emergency-stack" id="emergency-stack"></div>
+
+        <h3 class="section-title" style="color:#38bdf8;margin-top:2rem">Adoption Success Gallery</h3>
+        <p class="section-sub" style="margin-top:-0.5rem;margin-bottom:1rem;">Forever homes found</p>
+        <div class="success-gallery" id="success-gallery"></div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/data-display.js"></script>
+</body>
+</html>
